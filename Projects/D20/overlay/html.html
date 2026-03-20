@@ -1,0 +1,27 @@
+<head>
+  <meta charset="utf-8" />
+  <title>Fenn Timer / Countdown Widget</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+</head>
+
+<body>
+  <div id="timer-widget">
+    <section class="timer-window theme state-paused progress-ring" id="timerWindow">
+      <div class="progress-bar-track" id="progressBarTrack">
+        <div class="progress-bar-fill" id="progressBarFill"></div>
+      </div>
+
+      <div class="panel-fill-layer" id="panelFillLayer"></div>
+
+      <div class="timer-center-wrap" id="timerCenterWrap">
+        <div class="time-readout" id="timeReadout">00:00</div>
+      </div>
+    </section>
+
+    <section class="audio-bin">
+      <audio id="audio-timer-play" preload="auto" src="{{audioFilesTimerPlay}}"></audio>
+      <audio id="audio-timer-pause" preload="auto" src="{{audioFilesTimerPause}}"></audio>
+      <audio id="audio-timer-complete" preload="auto" src="{{audioFilesTimerComplete}}"></audio>
+    </section>
+  </div>
+</body>

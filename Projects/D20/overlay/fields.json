@@ -1,0 +1,455 @@
+{
+    "defaultTimerMode": {
+        "type": "dropdown",
+        "label": "Default Mode",
+        "value": "countdown",
+        "options": {
+            "countdown": "Countdown",
+            "stopwatch": "Stopwatch (count up to limit)"
+        },
+        "group": "⚙️ Timer"
+    },
+    "defaultDuration": {
+        "type": "text",
+        "label": "Default Duration",
+        "value": "5mins",
+        "group": "⚙️ Timer"
+    },
+    "displayFormat": {
+        "type": "dropdown",
+        "label": "Time Display Format",
+        "value": "mmss",
+        "options": {
+            "mmss": "MM:SS",
+            "hhmmss": "HH:MM:SS"
+        },
+        "group": "⚙️ Timer"
+    },
+    "colorContainer": {
+        "type": "colorpicker",
+        "label": "Panel Background",
+        "value": "rgba(141,157,255,0.72)",
+        "group": "🎨 Panel Colours"
+    },
+    "colorDigitsRunning": {
+        "type": "colorpicker",
+        "label": "Digits — Running",
+        "value": "#ffffff",
+        "group": "🎨 Panel Colours"
+    },
+    "colorDigitsPaused": {
+        "type": "colorpicker",
+        "label": "Digits — Paused",
+        "value": "#f0f0ff",
+        "group": "🎨 Panel Colours"
+    },
+    "colorDigitsComplete": {
+        "type": "colorpicker",
+        "label": "Digits — Complete",
+        "value": "#ffffff",
+        "group": "🎨 Panel Colours"
+    },
+    "panelBorderW": {
+        "type": "slider",
+        "label": "Panel Border Width",
+        "value": 2,
+        "step": 1,
+        "min": 0,
+        "max": 12,
+        "group": "🎨 Panel Colours"
+    },
+    "panelBorderColor": {
+        "type": "colorpicker",
+        "label": "Panel Border Color",
+        "value": "rgba(255,255,255,0.35)",
+        "group": "🎨 Panel Colours"
+    },
+    "panelRadius": {
+        "type": "slider",
+        "label": "Panel Corner Radius",
+        "value": 28,
+        "step": 1,
+        "min": 0,
+        "max": 100,
+        "group": "📐 Panel Layout"
+    },
+    "panelPaddingX": {
+        "type": "slider",
+        "label": "Panel Padding X",
+        "value": 28,
+        "step": 1,
+        "min": 0,
+        "max": 120,
+        "group": "📐 Panel Layout"
+    },
+    "panelPaddingY": {
+        "type": "slider",
+        "label": "Panel Padding Y",
+        "value": 20,
+        "step": 1,
+        "min": 0,
+        "max": 120,
+        "group": "📐 Panel Layout"
+    },
+    "textOffsetX": {
+        "type": "slider",
+        "label": "Text Fine Tune X",
+        "value": 0,
+        "step": 1,
+        "min": -300,
+        "max": 300,
+        "group": "📐 Panel Layout"
+    },
+    "textOffsetY": {
+        "type": "slider",
+        "label": "Text Fine Tune Y",
+        "value": 0,
+        "step": 1,
+        "min": -200,
+        "max": 200,
+        "group": "📐 Panel Layout"
+    },
+    "fontDigits": {
+        "type": "dropdown",
+        "label": "Digits Font",
+        "value": "Roboto Mono",
+        "options": {
+            "Roboto Mono": "Roboto Mono",
+            "Space Mono": "Space Mono",
+            "IBM Plex Mono": "IBM Plex Mono",
+            "Orbitron": "Orbitron",
+            "Rajdhani": "Rajdhani",
+            "Chakra Petch": "Chakra Petch",
+            "Audiowide": "Audiowide",
+            "Teko": "Teko",
+            "Barlow Condensed": "Barlow Condensed",
+            "Exo 2": "Exo 2",
+            "Sora": "Sora",
+            "Outfit": "Outfit",
+            "Inter": "Inter",
+            "Poppins": "Poppins",
+            "Nunito Sans": "Nunito Sans",
+            "Rubik": "Rubik",
+            "Montserrat": "Montserrat",
+            "Oswald": "Oswald",
+            "Archivo": "Archivo",
+            "Prompt": "Prompt",
+            "Kanit": "Kanit",
+            "Work Sans": "Work Sans",
+            "Bebas Neue": "Bebas Neue",
+            "Anton": "Anton",
+            "Fira Sans": "Fira Sans",
+            "Fira Mono": "Fira Mono",
+            "JetBrains Mono": "JetBrains Mono",
+            "DM Sans": "DM Sans",
+            "Manrope": "Manrope",
+            "Urbanist": "Urbanist",
+            "Questrial": "Questrial",
+            "Lexend": "Lexend",
+            "Titillium Web": "Titillium Web",
+            "PT Sans": "PT Sans",
+            "Hind": "Hind",
+            "Source Sans 3": "Source Sans 3",
+            "Noto Sans": "Noto Sans",
+            "Cabin": "Cabin",
+            "Asap": "Asap",
+            "Signika": "Signika"
+        },
+        "group": "🔤 Typography"
+    },
+    "digitsMin": {
+        "type": "slider",
+        "label": "Digits Size Min",
+        "value": 34,
+        "step": 1,
+        "min": 16,
+        "max": 120,
+        "group": "🔤 Typography"
+    },
+    "digitsVW": {
+        "type": "slider",
+        "label": "Digits Responsive Strength (vw)",
+        "value": 10,
+        "step": 1,
+        "min": 2,
+        "max": 24,
+        "group": "🔤 Typography"
+    },
+    "digitsMax": {
+        "type": "slider",
+        "label": "Digits Size Max",
+        "value": 66,
+        "step": 1,
+        "min": 20,
+        "max": 180,
+        "group": "🔤 Typography"
+    },
+    "digitsWeight": {
+        "type": "slider",
+        "label": "Digits Weight",
+        "value": 800,
+        "step": 100,
+        "min": 300,
+        "max": 900,
+        "group": "🔤 Typography"
+    },
+    "digitsLetterSpacing": {
+        "type": "slider",
+        "label": "Digits Letter Spacing",
+        "value": 1,
+        "step": 0.5,
+        "min": -2,
+        "max": 8,
+        "group": "🔤 Typography"
+    },
+    "shadowDigits": {
+        "type": "text",
+        "label": "Digits Shadow (CSS text-shadow)",
+        "value": "0 1px 3px rgba(0,0,0,0.18)",
+        "group": "🔤 Typography"
+    },
+    "fillStyle": {
+        "type": "dropdown",
+        "label": "Progress Style",
+        "value": "ring",
+        "options": {
+            "ring": "Border Ring",
+            "bar": "Inner Bar",
+            "panel": "Panel Fill",
+            "none": "None"
+        },
+        "group": "📊 Progress Options"
+    },
+    "ringThickness": {
+        "type": "slider",
+        "label": "Ring Thickness",
+        "value": 5,
+        "step": 1,
+        "min": 1,
+        "max": 24,
+        "group": "📊 Progress Options"
+    },
+    "ringColor": {
+        "type": "colorpicker",
+        "label": "Ring Filled Color",
+        "value": "rgba(76,255,76,0.95)",
+        "group": "📊 Progress Options"
+    },
+    "ringBg": {
+        "type": "colorpicker",
+        "label": "Ring Empty Color",
+        "value": "rgba(255,255,255,0.10)",
+        "group": "📊 Progress Options"
+    },
+    "ringSmooth": {
+        "type": "checkbox",
+        "label": "Smooth Ring Animation",
+        "value": true,
+        "group": "📊 Progress Options"
+    },
+    "ringDirection": {
+        "type": "dropdown",
+        "label": "Ring Direction",
+        "value": "cw",
+        "options": {
+            "cw": "Clockwise",
+            "ccw": "Anti-clockwise"
+        },
+        "group": "📊 Progress Options"
+    },
+    "barThickness": {
+        "type": "slider",
+        "label": "Bar Thickness",
+        "value": 8,
+        "step": 1,
+        "min": 2,
+        "max": 40,
+        "group": "📊 Progress Options"
+    },
+    "barRadius": {
+        "type": "slider",
+        "label": "Bar Shape",
+        "value": 10,
+        "step": 1,
+        "min": 0,
+        "max": 20,
+        "group": "📊 Progress Options"
+    },
+    "barColor": {
+        "type": "colorpicker",
+        "label": "Bar Fill Color",
+        "value": "rgba(255,255,255,0.95)",
+        "group": "📊 Progress Options"
+    },
+    "barBg": {
+        "type": "colorpicker",
+        "label": "Bar Empty Color",
+        "value": "rgba(255,255,255,0.10)",
+        "group": "📊 Progress Options"
+    },
+    "barInsetX": {
+        "type": "slider",
+        "label": "Bar Side Inset",
+        "value": 28,
+        "step": 1,
+        "min": 0,
+        "max": 120,
+        "group": "📊 Progress Options"
+    },
+    "barOffsetX": {
+        "type": "slider",
+        "label": "Bar Fine Tune X",
+        "value": 0,
+        "step": 1,
+        "min": -200,
+        "max": 200,
+        "group": "📊 Progress Options"
+    },
+    "barOffsetY": {
+        "type": "slider",
+        "label": "Bar Fine Tune Y",
+        "value": 0,
+        "step": 1,
+        "min": -80,
+        "max": 80,
+        "group": "📊 Progress Options"
+    },
+    "panelFillColor": {
+        "type": "colorpicker",
+        "label": "Panel Fill Color",
+        "value": "rgba(255,255,255,0.55)",
+        "group": "📊 Progress Options"
+    },
+    "panelFillOpacity": {
+        "type": "slider",
+        "label": "Panel Fill Strength",
+        "value": 0.22,
+        "step": 0.02,
+        "min": 0,
+        "max": 1,
+        "group": "📊 Progress Options"
+    },
+    "panelFillSmooth": {
+        "type": "checkbox",
+        "label": "Smooth Panel Fill",
+        "value": true,
+        "group": "📊 Progress Options"
+    },
+    "panelFillLiquid": {
+        "type": "checkbox",
+        "label": "Liquid Panel Motion",
+        "value": false,
+        "group": "📊 Progress Options"
+    },
+    "panelFillWaveOpacity": {
+        "type": "slider",
+        "label": "Liquid Wave Strength",
+        "value": 0.35,
+        "step": 0.05,
+        "min": 0,
+        "max": 1,
+        "group": "📊 Progress Options"
+    },
+    "panelFillWaveSize": {
+        "type": "slider",
+        "label": "Liquid Wave Size",
+        "value": 18,
+        "step": 1,
+        "min": 6,
+        "max": 40,
+        "group": "📊 Progress Options"
+    },
+    "audioFilesTimerPlay": {
+        "type": "sound-input",
+        "label": "Play Sound",
+        "value": "",
+        "group": "🔈 Sound"
+    },
+    "audioLevelsTimerPlay": {
+        "type": "slider",
+        "label": "Play Volume",
+        "value": 50,
+        "step": 10,
+        "min": 0,
+        "max": 100,
+        "group": "🔈 Sound"
+    },
+    "audioFilesTimerPause": {
+        "type": "sound-input",
+        "label": "Pause Sound",
+        "value": "",
+        "group": "🔈 Sound"
+    },
+    "audioLevelsTimerPause": {
+        "type": "slider",
+        "label": "Pause Volume",
+        "value": 50,
+        "step": 10,
+        "min": 0,
+        "max": 100,
+        "group": "🔈 Sound"
+    },
+    "audioFilesTimerComplete": {
+        "type": "sound-input",
+        "label": "Complete Sound",
+        "value": "",
+        "group": "🔈 Sound"
+    },
+    "audioLevelsTimerComplete": {
+        "type": "slider",
+        "label": "Complete Volume",
+        "value": 20,
+        "step": 10,
+        "min": 0,
+        "max": 100,
+        "group": "🔈 Sound"
+    },
+    "setPrefix": {
+        "type": "text",
+        "label": "Command Prefix",
+        "value": "!",
+        "group": "💬 Commands"
+    },
+    "listCommandsSetTimer": {
+        "type": "text",
+        "label": "Set Countdown — {time}",
+        "value": "settimer",
+        "group": "💬 Commands"
+    },
+    "listCommandsSetStopwatch": {
+        "type": "text",
+        "label": "Set Stopwatch — {time}",
+        "value": "setstopwatch",
+        "group": "💬 Commands"
+    },
+    "listCommandsTimerPlay": {
+        "type": "text",
+        "label": "Play / Resume",
+        "value": "timerplay",
+        "group": "💬 Commands"
+    },
+    "listCommandsTimerPause": {
+        "type": "text",
+        "label": "Pause",
+        "value": "timerpause",
+        "group": "💬 Commands"
+    },
+    "listCommandsTimerReset": {
+        "type": "text",
+        "label": "Reset",
+        "value": "timerreset",
+        "group": "💬 Commands"
+    },
+    "listCommandsAddTime": {
+        "type": "text",
+        "label": "Add Time — {time}",
+        "value": "timeradd",
+        "group": "💬 Commands"
+    },
+    "listCommandsSubtractTime": {
+        "type": "text",
+        "label": "Subtract Time — {time}",
+        "value": "timersubtract",
+        "group": "💬 Commands"
+    }
+}

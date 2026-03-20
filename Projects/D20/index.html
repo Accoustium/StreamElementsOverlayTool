@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<!-- Scripts -->
+		<script src="https://cdn.streamelements.com/scripts/jquery_3.3.1.min.js"></script>
+		<script src="./base.js"></script>
+		<!-- CSS -->
+		<link rel="stylesheet" type="text/css" href="./overlay/css.css" />
+		<style>
+			body {
+				width: 597.66px;
+				height: 200.51px;
+				margin: 0;
+				overflow: hidden;
+			}
+		</style>
+	</head>
+	<body>
+		<!-- HTML -->
+		<html>
+			<div id="html-placeholder"></div>
+			<script>
+//				fetch('./overlay/html.html')
+//					.then(response => response.text())
+//					.then(htmlContent => {
+//						document.getElementById('html-placeholder').innerHTML = htmlContent;
+//					});
+				$(function (){
+					$("#html-placeholder").load('./overlay/html.html');
+				});
+			</script>
+		</html>
+
+		<!-- JS -->
+		<script src="./overlay/js.js"></script>
+	</body>
+</html>
